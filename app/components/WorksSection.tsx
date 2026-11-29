@@ -127,6 +127,16 @@ export default function WorksSection() {
             </Link>
           ))}
         </div>
+
+        <div className="mt-8 text-center">
+          <Link
+            href="/works/talks"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-ocean hover:underline"
+          >
+            講演・出張授業・建築ツアーの実績を一覧で見る
+            <span aria-hidden>→</span>
+          </Link>
+        </div>
       </div>
     </section>
   );
