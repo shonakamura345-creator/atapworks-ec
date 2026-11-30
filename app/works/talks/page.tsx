@@ -124,6 +124,24 @@ export default function TalksPage() {
           <p className="mt-5 text-sm leading-relaxed text-ink-sub">
             日時・対象・ご予算などが決まっていなくても大丈夫です。まずはお気軽にご相談ください。
           </p>
+          <dl className="mt-5 space-y-1 text-sm leading-relaxed text-ink">
+            <div className="flex flex-wrap gap-x-2">
+              <dt className="font-bold">相談先</dt>
+              <dd>株式会社ATAP Works（担当：中村奨）</dd>
+            </div>
+            <div className="flex flex-wrap gap-x-2">
+              <dt className="font-bold">メール</dt>
+              <dd>
+                <a href="mailto:info.shokenchikushi@gmail.com" className="text-ocean underline break-all">
+                  info.shokenchikushi@gmail.com
+                </a>
+              </dd>
+            </div>
+            <div className="flex flex-wrap gap-x-2">
+              <dt className="font-bold">フォーム</dt>
+              <dd>下のボタンから、トップページのお問い合わせフォームへ進めます。</dd>
+            </div>
+          </dl>
           <Link
             href="/#contact"
             className="mt-6 inline-flex items-center gap-1.5 rounded-full bg-ocean px-6 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
