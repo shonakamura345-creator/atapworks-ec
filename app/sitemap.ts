@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { products } from './data/products';
+import { columns } from './data/columns';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://atapworks.co.jp';
@@ -37,6 +38,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.5,
     },
+    {
+      url: `${baseUrl}/column`,
+      lastModified: now,
+      changeFrequency: 'daily',
+      priority: 0.8,
+    },
+    ...columns.map((c) => ({
+      url: `${baseUrl}/column/${c.slug}`,
+      lastModified: new Date(c.updated ?? c.published),
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    })),
     ...productPages,
   ];
 }

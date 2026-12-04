@@ -144,7 +144,7 @@ export default function TalksPage() {
           </dl>
           <Link
             href="/#contact"
-            className="mt-6 inline-flex items-center gap-1.5 rounded-full bg-ocean px-6 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+            className="mt-6 inline-flex items-center gap-1.5 btn-ocean px-6 py-3 text-sm font-semibold"
           >
             講演・授業・ツアーを相談する
             <span aria-hidden>→</span>
