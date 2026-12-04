@@ -40,27 +40,25 @@ export default function NewsSection() {
               key={item.id}
               className="bg-white rounded-lg border border-slate-200 p-4 hover:shadow-md transition-shadow"
             >
-              <div className="flex items-start gap-3">
-                <div className="flex-shrink-0">
-                  <div className="text-sm font-semibold text-slate-600">
+              <div className="min-w-0">
+                <div className="mb-1.5 flex flex-wrap items-center gap-2">
+                  <span className="text-sm font-semibold text-slate-600 whitespace-nowrap">
                     {formatDate(item.date)}
-                  </div>
+                  </span>
+                  {item.category && (
+                    <span
+                      className={`inline-block shrink-0 whitespace-nowrap px-2 py-0.5 text-xs font-semibold rounded border ${getCategoryColor(
+                        item.category
+                      )}`}
+                    >
+                      {item.category}
+                    </span>
+                  )}
                 </div>
-                <div className="flex-1 min-w-0">
-                  <div className="flex items-center gap-2 mb-1">
-                    {item.category && (
-                      <span
-                        className={`inline-block px-2 py-0.5 text-xs font-semibold rounded border ${getCategoryColor(
-                          item.category
-                        )}`}
-                      >
-                        {item.category}
-                      </span>
-                    )}
-                    <h3 className="text-base font-semibold text-slate-900">
-                      {item.title}
-                    </h3>
-                  </div>
+                <div>
+                  <h3 className="text-base font-semibold text-slate-900 mb-1">
+                    {item.title}
+                  </h3>
                   {item.content && (
                     <p className="text-sm text-slate-600">{item.content}</p>
                   )}
