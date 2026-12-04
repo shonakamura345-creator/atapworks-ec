@@ -65,12 +65,12 @@ export default function Hero() {
           <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-[28px] shadow-soft-lg">
             <Image
               src="/hero.jpg"
-              alt="Sho建築士（東京タワーを背景に）"
+              alt="Sho建築士（竹芝の水辺で）"
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
-              style={{ objectPosition: "50% 42%" }}
+              style={{ objectPosition: "50% 40%" }}
             />
           </div>
         </motion.div>
