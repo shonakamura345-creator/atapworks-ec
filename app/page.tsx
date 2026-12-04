@@ -69,21 +69,21 @@ export default function Home() {
                 </p>
                 <div className="space-y-3 text-left">
                   <div className="flex items-start gap-3">
-                    <div className="text-blue-600 text-lg mt-0.5">✨</div>
+                    <div className="mt-0.5 w-7 shrink-0 font-head text-sm font-bold tracking-wider text-ocean">01</div>
                     <p className="text-slate-700">
                       <span className="font-semibold">物理でつくる、理想の部屋</span><br />
                       <span className="text-sm">ドアの回転力、耐震構造、換気、断熱など、建築に欠かせない物理の概念をわかりやすく解説</span>
                     </p>
                   </div>
                   <div className="flex items-start gap-3">
-                    <div className="text-blue-600 text-lg mt-0.5">🎨</div>
+                    <div className="mt-0.5 w-7 shrink-0 font-head text-sm font-bold tracking-wider text-ocean">02</div>
                     <p className="text-slate-700">
                       <span className="font-semibold">イラストで学ぶ</span><br />
                       <span className="text-sm">親しみやすいイラストと視覚的な説明で、難しい物理の概念もスッキリ理解</span>
                     </p>
                   </div>
                   <div className="flex items-start gap-3">
-                    <div className="text-blue-600 text-lg mt-0.5">🏠</div>
+                    <div className="mt-0.5 w-7 shrink-0 font-head text-sm font-bold tracking-wider text-ocean">03</div>
                     <p className="text-slate-700">
                       <span className="font-semibold">身近なものから学ぶ</span><br />
                       <span className="text-sm">日常の出来事や身の回りのものを通して、物理と建築の関係を実感</span>
